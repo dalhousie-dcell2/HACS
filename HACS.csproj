@@ -1,0 +1,171 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{8582F64C-F92B-4D67-8B1A-D3C4CDD69D77}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>HACS</RootNamespace>
+    <AssemblyName>HACS</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>full</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <DebugSymbols>true</DebugSymbols>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="BouncyCastle.Cryptography, Version=2.0.0.0, Culture=neutral, PublicKeyToken=072edcf4a5328938, processorArchitecture=MSIL">
+      <HintPath>..\DCELL\packages\BouncyCastle.Cryptography.2.2.1\lib\net461\BouncyCastle.Cryptography.dll</HintPath>
+    </Reference>
+    <Reference Include="LJUDDotNet, Version=3.50.0.0, Culture=neutral, PublicKeyToken=9d6c109908595016, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\Program Files (x86)\LabJack\Drivers\LJUDDotNet.dll</HintPath>
+    </Reference>
+    <Reference Include="MailKit, Version=4.2.0.0, Culture=neutral, PublicKeyToken=4e064fe7c44a8f1b, processorArchitecture=MSIL">
+      <HintPath>..\DCELL\packages\MailKit.4.2.0\lib\net48\MailKit.dll</HintPath>
+    </Reference>
+    <Reference Include="MimeKit, Version=4.2.0.0, Culture=neutral, PublicKeyToken=bede1c8a46c66814, processorArchitecture=MSIL">
+      <HintPath>..\DCELL\packages\MimeKit.4.2.0\lib\net48\MimeKit.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\DCELL\packages\Newtonsoft.Json.13.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\DCELL\packages\System.Buffers.4.5.1\lib\net461\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Formats.Asn1, Version=7.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\DCELL\packages\System.Formats.Asn1.7.0.0\lib\net462\System.Formats.Asn1.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Memory, Version=4.0.1.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\DCELL\packages\System.Memory.4.5.5\lib\net461\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.4.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\DCELL\packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\DCELL\packages\System.Runtime.CompilerServices.Unsafe.6.0.0\lib\net461\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security" />
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\DCELL\packages\System.Threading.Tasks.Extensions.4.5.4\lib\net461\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ValueTuple, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\DCELL\packages\System.ValueTuple.4.5.0\lib\net47\System.ValueTuple.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Components\Actuator.cs" />
+    <Compile Include="Components\ActuatorController.cs" />
+    <Compile Include="Components\AlertManager.cs" />
+    <Compile Include="Components\AnalogOutput.cs" />
+    <Compile Include="Components\CRC.cs" />
+    <Compile Include="Components\FlowManager.cs" />
+    <Compile Include="Components\InductionFurnace.cs" />
+    <Compile Include="Components\InletPort.cs" />
+    <Compile Include="Components\CompoundPyrometer.cs" />
+    <Compile Include="Components\Port.cs" />
+    <Compile Include="Components\Controller.cs" />
+    <Compile Include="Components\Chamber.cs" />
+    <Compile Include="Components\Power.cs" />
+    <Compile Include="Components\OptrisPyrometer.cs" />
+    <Compile Include="Components\ProcessSensorsPyrometer.cs" />
+    <Compile Include="Components\Pyrometer.cs" />
+    <Compile Include="Components\StateManager.cs" />
+    <Compile Include="Components\VolumeCalibration.cs" />
+    <Compile Include="Components\Section.cs" />
+    <Compile Include="Components\ProcessManager.cs" />
+    <Compile Include="Components\ExtractionLine.cs" />
+    <Compile Include="Components\HacsLog.cs" />
+    <Compile Include="Components\DynamicQuantity.cs" />
+    <Compile Include="Components\MtiFurnace.cs" />
+    <Compile Include="Components\Eurotherm818Furnace.cs" />
+    <Compile Include="Components\IonGauge.cs" />
+    <Compile Include="Components\TubeFurnace.cs" />
+    <Compile Include="Components\VSPressure.cs" />
+    <Compile Include="Components\VacuumSystem.cs" />
+    <Compile Include="Components\GasSupply.cs" />
+    <Compile Include="Components\DigitalOutput.cs" />
+    <Compile Include="Components\EurothermFurnace.cs" />
+    <Compile Include="Components\FTColdfinger.cs" />
+    <Compile Include="Components\GraphiteReactor.cs" />
+    <Compile Include="Components\Heater.cs" />
+    <Compile Include="Components\LabJackU6.cs" />
+    <Compile Include="Components\LinePort.cs" />
+    <Compile Include="Components\MassFlowController.cs" />
+    <Compile Include="Components\Meter.cs" />
+    <Compile Include="Components\OnOffDevice.cs" />
+    <Compile Include="Components\ProcessSequence.cs" />
+    <Compile Include="Components\Sample.cs" />
+    <Compile Include="Components\SwitchBank.cs" />
+    <Compile Include="Components\LnManifold.cs" />
+    <Compile Include="Components\TempSensor.cs" />
+    <Compile Include="Components\ThermalController.cs" />
+    <Compile Include="Components\Valve.cs" />
+    <Compile Include="Components\VTColdfinger.cs" />
+    <Compile Include="Components\CEGS.cs" />
+    <Compile Include="Components\XGS-600.cs" />
+    <Compile Include="Core\AsyncQueue.cs" />
+    <Compile Include="Core\CachedList.cs" />
+    <Compile Include="Core\Extensions.cs" />
+    <Compile Include="Core\Hacs.cs" />
+    <Compile Include="Core\HacsAttributes.cs" />
+    <Compile Include="Core\HacsBase.cs" />
+    <Compile Include="Core\HacsBridge.cs" />
+    <Compile Include="Core\IgnoreDefaultsContractResolver.cs" />
+    <Compile Include="Components\Interfaces.cs" />
+    <Compile Include="Core\Interfaces.cs" />
+    <Compile Include="Core\NamedObject.cs" />
+    <Compile Include="Core\Public Enums.cs" />
+    <Compile Include="Core\HacsComponent.cs" />
+    <Compile Include="Core\ContactInfo.cs" />
+    <Compile Include="Core\SmtpInfo.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Utilities\Utilities.csproj">
+      <Project>{d112de6f-9832-4dab-b941-5cbde5863b69}</Project>
+      <Name>Utilities</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="packages.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
